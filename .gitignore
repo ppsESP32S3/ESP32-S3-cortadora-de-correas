@@ -1,0 +1,32 @@
+# Build and compilation
+build/
+.pio/
+.pioenvs/
+*.o
+*.a
+*.so
+*.exe
+*.out
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Arduino specific
+*.hex
+*.bin
+*.elf
+
+# SquareLine autosave and backups
+ui/autosave/
+ui/backup/
+ui/cache/
+*.zip
+
+# Temporary files
+*.tmp
+*.log
